@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1> E-Mart</h1>
+
+        <div class="controls">
+            <select id="filterCategory">
+                <option value="all">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="clothing">Clothing</option>
+                <option value="books">Books</option>
+                <option value="furniture">Furniture</option>
+            </select>
+
+            <select id="sortProducts">
+                <option value="default">Sort By</option>
+                <option value="priceLow">Price: Low → High</option>
+                <option value="priceHigh">Price: High → Low</option>
+            </select>
+        </div>
+
+        <div class="header-buttons">
+            <button id="openCart">Cart (<span id="cartCount">0</span>)</button>
+            <button id="openWishlist">Wishlist</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="productList" class="product-container"></div>
+    </main>
+
+    <!-- CART MODAL -->
+<div id="cartModal" class="modal">
+    <div class="modal-content">
+        <h2>Your Cart</h2>
+        <ul id="cartItems"></ul>
+
+        <h3>Total: ₹<span id="cartTotal">0</span></h3>
+
+        <button id="closeCart">Close</button>
+    </div>
+</div>
+
+
+    <!-- WISHLIST MODAL -->
+    <div id="wishlistModal" class="modal">
+        <div class="modal-content">
+            <h2>Your Wishlist</h2>
+            <ul id="wishlistItems"></ul>
+            <button id="closeWishlist">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
